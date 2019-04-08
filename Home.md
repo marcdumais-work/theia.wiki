@@ -1,8 +1,12 @@
 Welcome to the theia wiki!
 
 ##### Shortcuts
-[Headers](#case-3rd-party-project-code-copiedforked-from-another-project-into-eclipse-theia-maintained-by-us)  
-[Emphasis](#emphasis)
+I want to...
+
+[Copy-over some code from another project, for us to maintain](#case-3rd-party-project-code-copiedforked-from-another-project-into-eclipse-theia-maintained-by-us)  
+[Add or update a production dependency](#case-new-or-updated-npm-production-dependency)  
+[Add or update a test/build dependency](#case-new-or-updated-testbuild-dependency-eg-devdependencies)  
+
 
 <a name="headers"/>
 ## headers
