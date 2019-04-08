@@ -1,4 +1,3 @@
-Welcome to the theia wiki!
 
 ##### Shortcuts
 I want to...
@@ -8,8 +7,7 @@ I want to...
 [Add or update a test/build dependency](#case-new-or-updated-testbuild-dependency-eg-devdependencies)  
 
 
-<a name="headers"/>
-## headers
+
 
 
 
