@@ -1,7 +1,7 @@
 Welcome to the theia wiki!
 
 ##### Shortcuts
-[Headers](#https://github.com/marcdumais-work/theia/wiki/_new#case-3rd-party-project-code-copiedforked-from-another-project-into-eclipse-theia-maintained-by-us)  
+[Headers](#https://github.com/marcdumais-work/theia/wiki#case-3rd-party-project-code-copiedforked-from-another-project-into-eclipse-theia-maintained-by-us)  
 [Emphasis](#emphasis)
 
 <a name="headers"/>
